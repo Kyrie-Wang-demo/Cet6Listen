@@ -1,0 +1,17 @@
+/.gradle/
+/.idea/
+/.kotlin/
+/local.properties
+**/build/
+/dist/
+/tools/cache/
+/app/src/main/assets/dictionary/ecdict.db
+*.iml
+*.apk
+*.jks
+*.keystore
+*.p12
+*.pfx
+/signing.properties
+/history/
+__pycache__

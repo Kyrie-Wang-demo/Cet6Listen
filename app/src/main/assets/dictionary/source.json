@@ -1,0 +1,14 @@
+{
+  "revision": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+  "repository": "https://github.com/skywind3000/ECDICT",
+  "counts": {
+    "entries": 770611,
+    "cet6": 5407,
+    "forms": 95134
+  },
+  "sha256": {
+    "ecdict.csv": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+    "lemma.en.txt": "e255b097404e3e0052060e2ddf6e15a1414f577071d63d51d2ca0ce9dacee0fc",
+    "LICENSE": "f8552dd246f61a4e064569eae6194a01c6b3d63b03bf27c6ca863593c549ed0f"
+  }
+}

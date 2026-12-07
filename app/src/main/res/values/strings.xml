@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">六级听记</string>
+    <style name="Theme.Cet6" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
